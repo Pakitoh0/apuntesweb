@@ -1,0 +1,8 @@
+# Solo se versiona lo que se publica; los PDF de los apuntes quedan fuera
+*
+!.gitignore
+!README.md
+!Aucorsa_estudio.html
+!.github/
+!.github/workflows/
+!.github/workflows/deploy.yml
